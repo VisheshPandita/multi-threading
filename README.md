@@ -1,6 +1,6 @@
 # Advanced Java Multi-Threading (Fintech Edition)
 
-This project is a comprehensive guide and codebase demonstrating advanced Java multi-threading and concurrency concepts. It is specifically tailored for an SDE-2 developer working in the Fintech domain, particularly within a Payment Gateway environment.
+This project is a comprehensive guide and codebase demonstrating advanced Java multi-threading and concurrency concepts. It is specifically tailored for a developer working in the Fintech domain, particularly within a Payment Gateway environment.
 
 Every concept is implemented with a realistic, production-grade fintech scenario, moving beyond academic `Foo/Bar` examples to practical implementations involving transaction processing, fraud checks, ledger reconciliation, and rate limiting.
 
